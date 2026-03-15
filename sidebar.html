@@ -4,36 +4,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Tab/Page Title -->
-    <title>Button testing</title>
-    <!-- Mapbox GL JS CDN Link -->
-    <script src='https://api.mapbox.com/mapbox-gl-js/v3.18.1/mapbox-gl.js'></script>
-    <link href='https://api.mapbox.com/mapbox-gl-js/v3.18.1/mapbox-gl.css' rel='stylesheet' />
+    <title>Document</title>
     <!-- Bootstrap CDN Link -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Mapbox GL JS CDN Link -->
+    <script src='https://api.mapbox.com/mapbox-gl-js/v1.12.0/mapbox-gl.js'></script>
+    <link href='https://api.mapbox.com/mapbox-gl-js/v1.12.0/mapbox-gl.css' rel='stylesheet' />
     <!-- CSS Reference -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <div id="map">
+
+        <!-- Sidebar Code (left) -->
         <div id="left" class="sidebar flex-center left collapsed">
 
             <div class="sidebar-content rounded-rect flex-center">
-                Left Sidebar <div class="sidebar-toggle rounded-rect left" onclick="toggleSidebar('left')">&rarr;</div>
+                Left Sidebar <div class="sidebar-toggle rounded-rect left" onclick="toggleSidebar('left')">&rarr;
+                </div>
             </div>
 
         </div>
 
-        <div id="right" class="sidebar flex-center right collapsed">
+        <!-- Right sidebar code, IF NECESSARY -->
+        <!-- <div id="right" class="sidebar flex-center right collapsed">
 
             <div class="sidebar-content rounded-rect flex-center">
                 Right Sidebar <div class="sidebar-toggle rounded-rect right" onclick="toggleSidebar('right')">&larr;
                 </div>
             </div>
 
-        </div>
+        </div> -->
 
     </div>
 
@@ -44,8 +47,8 @@
     </script>
     <script src="script.js">
     </script>
-</body>
 
-<!-- Code attribution: https://codesandbox.io/p/sandbox/javascript-api-mapbox-map-sidebar-bjiow?file=%2Findex.html%3A113%2C21-113%2C30 -->
+    <!-- Sidebar HTML, style, and script attribution: by GitHub user antelove19, on Sandbox (codesandbox.io) https://bjiow.csb.app/, https://codesandbox.io/p/sandbox/javascript-api-mapbox-map-sidebar-bjiow?file=%2Findex.html%3A113%2C21-113%2C30 -->
+</body>
 
 </html>
